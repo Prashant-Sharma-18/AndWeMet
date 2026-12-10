@@ -110,7 +110,7 @@ export const InfluencerPortalPage: React.FC = () => {
                 <div className="awm-form-panel">
                   <h3 style={{ marginBottom: 8 }}>Send a Personal Invite</h3>
                   <p style={{ fontSize: 14, opacity: 0.9, marginBottom: 14 }}>
-                    Log a referral for someone you are personally introducing to AndWeMet.
+                    Log a referral for someone you are personally introducing to KindredVow.
                   </p>
                   <form onSubmit={handleInvite} style={{ display: 'flex', gap: 8 }}>
                     <input

@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
       return;
     }
     await apiSaveSubmission('newsletter', { email: trimmed });
-    showToast(`Subscribed ${trimmed} to AndWeMet updates!`, 'success');
+    showToast(`Subscribed ${trimmed} to KindredVow updates!`, 'success');
     setEmail('');
   };
 
@@ -26,7 +26,7 @@ export const Footer: React.FC = () => {
       <div className="awm-footer-top">
         <div className="container awm-footer-grid">
           <div className="awm-footer-col">
-            <h3>AndWeMet</h3>
+            <h3>KindredVow</h3>
             <p>
               A data science enabled matchmaking platform helping verified individuals aged 30–55
               find meaningful companionship with dignity and trust.
@@ -90,11 +90,11 @@ export const Footer: React.FC = () => {
 
       <div className="awm-footer-bottom">
         <div className="awm-copyright">
-          &copy; {new Date().getFullYear()} AndWeMet. All Rights Reserved.
+          &copy; {new Date().getFullYear()} KindredVow. All Rights Reserved.
         </div>
         <div className="awm-social">
           <a
-            href="https://www.facebook.com/AndWeMet/"
+            href="https://www.facebook.com/KindredVow/"
             target="_blank"
             rel="noreferrer"
             aria-label="Facebook"

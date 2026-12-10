@@ -89,8 +89,8 @@ export const Navbar: React.FC = () => {
     >
       <div className="container awm-navbar-inner">
         <Link to="/" className="awm-brand" onClick={closeAll}>
-          <img src="/img/cs-logo-sm.png" alt="AndWeMet logo" />
-          <span>AndWeMet</span>
+          <img src="/img/cs-logo-sm.png" alt="KindredVow logo" />
+          <span>KindredVow</span>
         </Link>
 
         <button
@@ -247,7 +247,7 @@ export const Navbar: React.FC = () => {
                   <div className="awm-mega-spotlight">
                     <h4>Join 6,400+ Verified Members</h4>
                     <p>
-                      Every profile on AndWeMet undergoes mandatory background verification so you
+                      Every profile on KindredVow undergoes mandatory background verification so you
                       connect only with sincere individuals aged 30–55.
                     </p>
                     <button
@@ -293,7 +293,7 @@ export const Navbar: React.FC = () => {
               <div className="awm-mega-panel" role="region" aria-label="Resources menu">
                 <div className="container awm-mega-grid">
                   <div>
-                    <h4 className="awm-mega-heading">AndWeMet Journal</h4>
+                    <h4 className="awm-mega-heading">KindredVow Journal</h4>
                     <ul className="awm-mega-list">
                       <li>
                         <Link to="/blog" className="awm-mega-link" onClick={closeAll}>
@@ -377,7 +377,7 @@ export const Navbar: React.FC = () => {
                   <div className="awm-mega-spotlight">
                     <h4>Mandatory Verification</h4>
                     <p>
-                      Learn how our identity and background screening keeps the AndWeMet community
+                      Learn how our identity and background screening keeps the KindredVow community
                       authentic and respectful.
                     </p>
                     <Link

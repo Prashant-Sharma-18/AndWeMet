@@ -106,7 +106,7 @@ export const SurveyPage: React.FC = () => {
         return false;
       }
       if (form.heardFrom.length === 0) {
-        setError('Please select at least one way you heard about AndWeMet.');
+        setError('Please select at least one way you heard about KindredVow.');
         return false;
       }
     }
@@ -132,9 +132,9 @@ export const SurveyPage: React.FC = () => {
     <>
       <section className="awm-page-hero awm-page-hero--about" style={{ minHeight: 240 }}>
         <div className="container">
-          <h1>AndWeMet Matchmaking Survey</h1>
+          <h1>KindredVow Matchmaking Survey</h1>
           <p>
-            Your personal details remain strictly confidential. Help us tailor AndWeMet for adults
+            Your personal details remain strictly confidential. Help us tailor KindredVow for adults
             aged 30–55.
           </p>
         </div>
@@ -425,7 +425,7 @@ export const SurveyPage: React.FC = () => {
                     </div>
 
                     <div className="awm-form-group">
-                      <label>6) Would you like to be updated on AndWeMet features &amp; events?</label>
+                      <label>6) Would you like to be updated on KindredVow features &amp; events?</label>
                       <div style={{ display: 'flex', gap: 18 }}>
                         {['Yes', 'No'].map((ans) => (
                           <label
@@ -491,7 +491,7 @@ export const SurveyPage: React.FC = () => {
                     </div>
 
                     <div className="awm-form-group">
-                      <label>How did you hear about AndWeMet?</label>
+                      <label>How did you hear about KindredVow?</label>
                       <div style={{ display: 'grid', gap: 8, marginTop: 8 }}>
                         {['Google', 'A friend or family member', 'Social Media', 'Newspaper / Press'].map(
                           (src) => (

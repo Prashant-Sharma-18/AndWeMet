@@ -107,7 +107,7 @@ export const INITIAL_CHATS: Record<string, ChatMessage[]> = {
     {
       id: 'c2',
       sender: 'them',
-      text: 'Hello! Loved reading your profile on AndWeMet. Would be great to connect.',
+      text: 'Hello! Loved reading your profile on KindredVow. Would be great to connect.',
       timestamp: 'Yesterday',
     },
   ],

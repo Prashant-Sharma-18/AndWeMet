@@ -43,14 +43,14 @@ export async function apiDemoLogin(role: 'member' | 'admin'): Promise<UserSessio
     return role === 'admin'
       ? {
           firstName: 'Admin',
-          lastName: 'AWM',
-          email: 'admin@andwemet.com',
+          lastName: 'KV',
+          email: 'admin@KindredVow.com',
           role: 'admin',
         }
       : {
           firstName: 'Demo',
           lastName: 'Member',
-          email: 'demo@andwemet.com',
+          email: 'demo@KindredVow.com',
           role: 'member',
         };
   }
@@ -268,7 +268,7 @@ export interface InfluencerReferralStats {
 }
 
 const DEFAULT_REFERRALS: InfluencerReferralStats = {
-  code: 'AWM-PARTNER26',
+  code: 'KV-PARTNER26',
   clicks: 48,
   signups: 14,
   verified: 9,
@@ -348,7 +348,7 @@ export async function apiGetAdminOverview(): Promise<AdminOverview> {
       usersCount: 1,
       submissions: getSubmissions(),
       verifications: {
-        'demo@andwemet.com': {
+        'demo@KindredVow.com': {
           status: 'pending',
           idType: 'Aadhaar / National ID',
           lastFour: '4829',

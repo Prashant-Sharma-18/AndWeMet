@@ -1,17 +1,17 @@
-# AndWeMet — Thoughtful Matchmaking for Ages 30–55
+# KindredVow — Thoughtful Matchmaking for Ages 30–55
 
-**AndWeMet** is a full-stack, mobile-first matchmaking platform built with **React 18**, **TypeScript**, **Vite**, and an **Express REST API**. Designed around trust, maturity, and mandatory verification, AndWeMet connects verified adults aged 30–55 looking for meaningful companionship.
+**KindredVow** is a full-stack, mobile-first matchmaking platform built with **React 18**, **TypeScript**, **Vite**, and an **Express REST API**. Designed around trust, maturity, and mandatory verification, KindredVow connects verified adults aged 30–55 looking for meaningful companionship.
 
 ---
 
-## What AndWeMet Provides
+## What KindredVow Provides
 
 ### For Visitors & Prospective Members
 - **Editorial Landing Experience (`/`)**: Platform overview, verified member statistics, mobile app showcase, video introduction modal, testimonial carousel, recently registered profiles, and relationship journal previews.
-- **About Us (`/about`)**: The story behind AndWeMet and why curated, data-informed matchmaking outperforms endless swiping for adults 30–55.
+- **About Us (`/about`)**: The story behind KindredVow and why curated, data-informed matchmaking outperforms endless swiping for adults 30–55.
 - **3-Step Matchmaking Survey (`/survey`)**: Validated multi-step onboarding survey capturing marital status, city, profession, age (30–55), partner preferences, deal-breakers, and trust feedback.
 - **FAQ & Early-Bird Registration (`/faq`)**: Interactive FAQ accordion and conditional early-bird registration form (with dynamic fields for Divorced, Separated, Widow, and Widower statuses).
-- **AndWeMet Journal (`/blog`)**: Category-filterable articles on mature relationships, trust, and second chances, with an in-page article reader.
+- **KindredVow Journal (`/blog`)**: Category-filterable articles on mature relationships, trust, and second chances, with an in-page article reader.
 - **Membership Packages (`/packages`)**: Transparent **Explorer**, **Silver Connect**, **Gold Concierge**, and **Platinum Bespoke** tiers with Monthly/Annual billing toggle and checkout confirmation modal.
 - **Contact Us (`/contact`)**: Member advisory and support inquiry form.
 - **Bilingual Support (`EN` / `HI`)**: Instant English and Hindi UI switching from the navigation bar.

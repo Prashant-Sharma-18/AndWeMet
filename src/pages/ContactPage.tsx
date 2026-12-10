@@ -61,7 +61,7 @@ export const ContactPage: React.FC = () => {
             <div style={{ display: 'grid', gap: 18 }}>
               <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
                 <Mail size={20} color="#7a1e3a" />
-                <span>support@andwemet.com</span>
+                <span>support@KindredVow.com</span>
               </div>
               <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
                 <Phone size={20} color="#7a1e3a" />

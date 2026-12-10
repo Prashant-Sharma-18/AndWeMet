@@ -40,7 +40,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({
         <div style={{ position: 'relative', paddingBottom: '56.25%', height: 0 }}>
           <iframe
             src={`https://www.youtube.com/embed/${videoId}?autoplay=1`}
-            title="AndWeMet Introduction Video"
+            title="KindredVow Introduction Video"
             allow="autoplay; encrypted-media; picture-in-picture"
             allowFullScreen
             style={{

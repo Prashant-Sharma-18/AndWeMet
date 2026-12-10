@@ -87,8 +87,8 @@ const DEFAULT_DB = {
     {
       id: 'usr-admin',
       firstName: 'Admin',
-      lastName: 'AWM',
-      email: 'admin@andwemet.com',
+      lastName: 'KV',
+      email: 'admin@KindredVow.com',
       gender: 'Female',
       mobile: '9999999999',
       role: 'admin',
@@ -112,13 +112,13 @@ const DEFAULT_DB = {
       {
         id: 'c2',
         sender: 'them',
-        text: 'Hello! Loved reading your profile on AndWeMet. Would be great to connect.',
+        text: 'Hello! Loved reading your profile on KindredVow. Would be great to connect.',
         timestamp: 'Yesterday',
       },
     ],
   },
   verifications: {
-    'demo@andwemet.com': {
+    'demo@KindredVow.com': {
       status: 'pending',
       idType: 'Aadhaar / National ID',
       lastFour: '4829',
@@ -129,7 +129,7 @@ const DEFAULT_DB = {
   reports: [],
   preferences: {},
   referrals: {
-    code: 'AWM-PARTNER26',
+    code: 'KV-PARTNER26',
     clicks: 48,
     signups: 14,
     verified: 9,
@@ -223,7 +223,7 @@ function requireAdmin(req, res, next) {
 app.use(attachUser);
 
 app.get('/api/health', (_req, res) => {
-  res.json({ status: 'ok', service: 'andwemet-api' });
+  res.json({ status: 'ok', service: 'KindredVow-api' });
 });
 
 // Auth endpoints
@@ -246,15 +246,15 @@ app.post('/api/auth/demo-login', authRateLimit, (req, res) => {
       ? {
           id: 'usr-admin',
           firstName: 'Admin',
-          lastName: 'AWM',
-          email: 'admin@andwemet.com',
+          lastName: 'KV',
+          email: 'admin@KindredVow.com',
           role: 'admin',
         }
       : {
           id: 'usr-demo',
           firstName: 'Demo',
           lastName: 'Member',
-          email: 'demo@andwemet.com',
+          email: 'demo@KindredVow.com',
           role: 'member',
         };
   setAuthCookie(res, user);
@@ -535,5 +535,5 @@ app.post('/api/admin/verifications/:email', requireAdmin, (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`AndWeMet API server running on http://localhost:${PORT}`);
+  console.log(`KindredVow API server running on http://localhost:${PORT}`);
 });

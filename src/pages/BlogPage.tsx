@@ -34,7 +34,7 @@ export const BlogPage: React.FC = () => {
     <>
       <section className="awm-page-hero awm-page-hero--about" style={{ minHeight: 240 }}>
         <div className="container">
-          <h1>AndWeMet Journal</h1>
+          <h1>KindredVow Journal</h1>
           <p>
             Thoughtful perspectives on mature matchmaking, trust, and building lasting
             companionship.

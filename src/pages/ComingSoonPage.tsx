@@ -7,7 +7,7 @@ export const ComingSoonPage: React.FC = () => {
       <div className="container">
         <h1 style={{ fontSize: 52, letterSpacing: 2 }}>COMING SOON</h1>
         <p style={{ marginBottom: 28 }}>
-          The AndWeMet mobile app for iOS and Android is launching soon. Explore our platform,
+          The KindredVow mobile app for iOS and Android is launching soon. Explore our platform,
           share your preferences, or join our Influencer community today.
         </p>
         <div

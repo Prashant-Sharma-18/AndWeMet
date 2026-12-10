@@ -72,7 +72,7 @@ export const FaqPage: React.FC = () => {
         <div className="container">
           <h1>Frequently Asked Questions</h1>
           <p>
-            Everything you need to know about AndWeMet, mandatory verification, and our early-bird
+            Everything you need to know about KindredVow, mandatory verification, and our early-bird
             membership.
           </p>
         </div>

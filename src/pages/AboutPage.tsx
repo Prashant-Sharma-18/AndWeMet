@@ -7,7 +7,7 @@ const ABOUT_SECTIONS = [
     image: '/img/journey.png',
     title: 'Embark on a Beautiful Journey',
     paragraphs: [
-      'It takes an effort to make "me" & "you" into "We" — thus started AndWeMet. The journey from me to us is one which AndWeMet aspires to partner you on.',
+      'It takes an effort to make "me" & "you" into "We" — thus started KindredVow. The journey from me to us is one which KindredVow aspires to partner you on.',
     ],
   },
   {
@@ -24,13 +24,13 @@ const ABOUT_SECTIONS = [
     image: '/img/chance.png',
     title: 'Give Love a Chance',
     paragraphs: [
-      'We can list the pros and cons for you, yet our bar is heavily inclined toward real compatibility — that is the assurance of AndWeMet. We support those 30 years and above in finding a genuine companion.',
+      'We can list the pros and cons for you, yet our bar is heavily inclined toward real compatibility — that is the assurance of KindredVow. We support those 30 years and above in finding a genuine companion.',
     ],
   },
   {
     id: 'why',
     image: '/img/why.png',
-    title: 'Why AndWeMet',
+    title: 'Why KindredVow',
     paragraphs: [
       'Because we are different from what is available, and because we understand:',
       '• You want a trusted source to introduce you to a prospective companion.',
@@ -45,7 +45,7 @@ export const AboutPage: React.FC = () => {
     <>
       <section className="awm-page-hero awm-page-hero--about">
         <div className="container">
-          <h1>About AndWeMet</h1>
+          <h1>About KindredVow</h1>
           <p>
             A data science enabled matchmaking technology platform helping those in the age band of
             30 – 55 years find a relevant, verified match.

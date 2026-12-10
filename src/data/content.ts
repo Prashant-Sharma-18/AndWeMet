@@ -98,7 +98,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     initials: 'AV',
     image: '/img/blog-coffee.jpg',
     quote:
-      'After turning 36, conventional matrimony sites felt overwhelming and impersonal. AndWeMet introduced us based on shared values and life outlook — we knew on our second coffee that this was different.',
+      'After turning 36, conventional matrimony sites felt overwhelming and impersonal. KindredVow introduced us based on shared values and life outlook — we knew on our second coffee that this was different.',
   },
   {
     id: 't2',
@@ -108,7 +108,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     initials: 'RM',
     image: '/img/profile-kabir.jpg',
     quote:
-      'The mandatory background check gave me real peace of mind. Every conversation I had on AndWeMet was respectful, authentic, and free of fake profiles.',
+      'The mandatory background check gave me real peace of mind. Every conversation I had on KindredVow was respectful, authentic, and free of fake profiles.',
   },
   {
     id: 't3',
@@ -118,7 +118,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     initials: 'MK',
     image: '/img/profile-meera.jpg',
     quote:
-      'As someone focused on my career in my twenties, finding a partner in my mid-thirties felt daunting. AndWeMet made the journey from "me" to "we" warm and effortless.',
+      'As someone focused on my career in my twenties, finding a partner in my mid-thirties felt daunting. KindredVow made the journey from "me" to "we" warm and effortless.',
   },
   {
     id: 't4',
@@ -128,7 +128,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     initials: 'SK',
     image: '/img/blog-secondchance.jpg',
     quote:
-      'Giving love a second chance in our forties seemed intimidating until we joined AndWeMet. The curated introductions respected our maturity and life experiences.',
+      'Giving love a second chance in our forties seemed intimidating until we joined KindredVow. The curated introductions respected our maturity and life experiences.',
   },
 ];
 
@@ -180,7 +180,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: [
       'By the time we reach our thirties and forties, our priorities, habits, and emotional boundaries are well-formed. Like baked earthen pots, we carry unique shapes and stories.',
       'Traditional matrimonial portals often optimize for volume rather than compatibility, leaving busy professionals fatigued by unverified profiles and mismatched expectations.',
-      'AndWeMet combines data science with mandatory verification so every introduction respects your time, safety, and readiness for a genuine partnership.',
+      'KindredVow combines data science with mandatory verification so every introduction respects your time, safety, and readiness for a genuine partnership.',
     ],
   },
   {
@@ -206,10 +206,10 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '3 min read',
     image: '/img/couple1.jpg',
     excerpt:
-      'Studies show up to 70% of profiles on unverified platforms contain inaccuracies. Here is how AndWeMet keeps our community authentic.',
+      'Studies show up to 70% of profiles on unverified platforms contain inaccuracies. Here is how KindredVow keeps our community authentic.',
     content: [
       'Trust is the foundation of any meaningful conversation. Without it, even promising matches stall before the first meeting.',
-      'Every AndWeMet member completes identity and background verification before appearing in curated match recommendations.',
+      'Every KindredVow member completes identity and background verification before appearing in curated match recommendations.',
       'This single commitment eliminates bots, catfishing, and casual time-wasters, allowing real people to meet with confidence.',
     ],
   },
@@ -225,7 +225,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: [
       'Life chapters change, and wanting companionship at 40 or 50 is deeply human. Yet social circles naturally shrink as friends get busy with their own families.',
       'A trusted introduction platform bridges that gap without awkwardness or judgment.',
-      'On AndWeMet, you choose how you define your relationship — whether marriage, long-term partnership, or committed companionship.',
+      'On KindredVow, you choose how you define your relationship — whether marriage, long-term partnership, or committed companionship.',
     ],
   },
 ];
@@ -233,38 +233,38 @@ export const BLOG_POSTS: BlogPost[] = [
 export const GENERAL_FAQS: FaqItem[] = [
   {
     id: 'faq-1',
-    question: 'What is AndWeMet?',
+    question: 'What is KindredVow?',
     answer: [
-      'AndWeMet is a Data Science Enabled Matchmaking Technology Platform to help those in the age band of 30 – 55 years find a relevant match.',
-      'AndWeMet is built to be a trusted platform connecting you to a real individual — all profiles on our platform go through mandatory background verification.',
+      'KindredVow is a Data Science Enabled Matchmaking Technology Platform to help those in the age band of 30 – 55 years find a relevant match.',
+      'KindredVow is built to be a trusted platform connecting you to a real individual — all profiles on our platform go through mandatory background verification.',
     ],
   },
   {
     id: 'faq-2',
-    question: 'Who is AndWeMet for?',
+    question: 'Who is KindredVow for?',
     answer: [
-      'AndWeMet is for Indians and those of Indian origin in the age band of 30 – 55 years who are single, divorced, separated, or widowed and looking to meet a compatible companion.',
+      'KindredVow is for Indians and those of Indian origin in the age band of 30 – 55 years who are single, divorced, separated, or widowed and looking to meet a compatible companion.',
     ],
   },
   {
     id: 'faq-3',
     question: 'Is there an age cut-off to be on the platform?',
     answer: [
-      'Yes, you need to be between 30 and 55 years of age to join the AndWeMet matchmaking platform.',
+      'Yes, you need to be between 30 and 55 years of age to join the KindredVow matchmaking platform.',
     ],
   },
   {
     id: 'faq-4',
-    question: 'How does AndWeMet verify profiles?',
+    question: 'How does KindredVow verify profiles?',
     answer: [
       'Every member completes government ID verification and a mandatory background check before their profile becomes active, ensuring a safe and authentic community.',
     ],
   },
   {
     id: 'faq-5',
-    question: 'What is the AndWeMet Influencer Program? How can I register?',
+    question: 'What is the KindredVow Influencer Program? How can I register?',
     answer: [
-      'The AndWeMet Influencer Program lets you earn rewards by referring single friends and family members aged 30–55 to our platform. Visit the Be an Influencer page to apply.',
+      'The KindredVow Influencer Program lets you earn rewards by referring single friends and family members aged 30–55 to our platform. Visit the Be an Influencer page to apply.',
     ],
   },
 ];
@@ -272,30 +272,30 @@ export const GENERAL_FAQS: FaqItem[] = [
 export const INFLUENCER_FAQS: FaqItem[] = [
   {
     id: 'inf-1',
-    question: 'What is AndWeMet Influencer all about?',
+    question: 'What is KindredVow Influencer all about?',
     answer: [
-      'Research shows many matchmaking sites suffer from fake or unverified profiles, creating mistrust. AndWeMet is a data science enabled matchmaking platform for ages 30–55 with mandatory verification on every profile.',
-      'As an AndWeMet Influencer, you become an extended partner who introduces single friends and family aged 30–55 to a trusted community.',
+      'Research shows many matchmaking sites suffer from fake or unverified profiles, creating mistrust. KindredVow is a data science enabled matchmaking platform for ages 30–55 with mandatory verification on every profile.',
+      'As an KindredVow Influencer, you become an extended partner who introduces single friends and family aged 30–55 to a trusted community.',
     ],
   },
   {
     id: 'inf-2',
-    question: 'What does it mean to be an AndWeMet Influencer?',
+    question: 'What does it mean to be an KindredVow Influencer?',
     answer: [
-      'AndWeMet rewards influencers for every verified referral sent to the platform. Once you sign up, our team gives you a complete walkthrough of how AndWeMet differs from traditional platforms.',
-      'Every qualified referral sent to AndWeMet helps you earn monetary rewards.',
+      'KindredVow rewards influencers for every verified referral sent to the platform. Once you sign up, our team gives you a complete walkthrough of how KindredVow differs from traditional platforms.',
+      'Every qualified referral sent to KindredVow helps you earn monetary rewards.',
     ],
   },
   {
     id: 'inf-3',
     question: 'What is the role of the Influencer?',
     answer: [
-      'It is simple: refer your single friends, colleagues, and family members in the age band of 30–55 years to AndWeMet so they can experience a verified, data-driven matchmaking journey.',
+      'It is simple: refer your single friends, colleagues, and family members in the age band of 30–55 years to KindredVow so they can experience a verified, data-driven matchmaking journey.',
     ],
   },
   {
     id: 'inf-4',
-    question: 'How do I join the AndWeMet Influencer Program?',
+    question: 'How do I join the KindredVow Influencer Program?',
     answer: [
       'Fill in your details in the application form on this page. Someone from our partnerships team will connect with you to walk through the next steps.',
     ],

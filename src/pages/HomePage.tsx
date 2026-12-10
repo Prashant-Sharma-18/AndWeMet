@@ -54,13 +54,13 @@ export const HomePage: React.FC = () => {
       <section className="pd-50">
         <div className="container center">
           <h2 className="c-pink" style={{ fontSize: 34 }}>
-            Welcome to AndWeMet
+            Welcome to KindredVow
           </h2>
           <div className="heart-divider">
             <img src="/img/heart-line.png" alt="" />
           </div>
           <p className="section-subtitle">
-            AndWeMet is a data science enabled matchmaking platform built exclusively for single,
+            KindredVow is a data science enabled matchmaking platform built exclusively for single,
             divorced, separated, and widowed adults aged 30–55.
           </p>
           <div className="grid-4">
@@ -80,7 +80,7 @@ export const HomePage: React.FC = () => {
         <div className="container grid-2 app-showcase">
           <div>
             <h2 className="c-pink">
-              <strong>Download</strong> Our App <strong>&ldquo;AndWeMet&rdquo;</strong>
+              <strong>Download</strong> Our App <strong>&ldquo;KindredVow&rdquo;</strong>
             </h2>
             <p style={{ fontSize: 17, color: '#555' }}>
               Connect thoughtfully on the go. Review verified introductions, manage privacy
@@ -100,7 +100,7 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
           <div className="center">
-            <img src="/img/app-image.png" alt="AndWeMet mobile application" />
+            <img src="/img/app-image.png" alt="KindredVow mobile application" />
           </div>
         </div>
       </section>
@@ -142,7 +142,7 @@ export const HomePage: React.FC = () => {
             <img src="/img/play.png" alt="Play video" />
           </button>
           <h3>
-            Discover how AndWeMet combines data science and mandatory verification to bring real
+            Discover how KindredVow combines data science and mandatory verification to bring real
             people together.
           </h3>
         </div>

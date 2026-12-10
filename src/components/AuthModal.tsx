@@ -106,7 +106,7 @@ export const AuthModal: React.FC = () => {
         mobile: mobile.trim(),
       });
       loginUser(session);
-      showToast(`Welcome to AndWeMet, ${session.firstName}!`, 'success');
+      showToast(`Welcome to KindredVow, ${session.firstName}!`, 'success');
       closeAuthModal();
     } catch (err) {
       setSignupError(err instanceof Error ? err.message : 'Signup failed.');
@@ -186,7 +186,7 @@ export const AuthModal: React.FC = () => {
           <div className="awm-auth-grid">
             <div className="awm-auth-aside">
               <div className="center">
-                <img src="/img/logo.png" alt="AndWeMet" style={{ height: 52, marginBottom: 10 }} />
+                <img src="/img/logo.png" alt="KindredVow" style={{ height: 52, marginBottom: 10 }} />
                 <h4 style={{ margin: 0, color: '#7a1e3a' }}>We find the best match for you</h4>
               </div>
               <div className="awm-auth-benefit">

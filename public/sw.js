@@ -1,4 +1,4 @@
-const CACHE_NAME = 'andwemet-v1';
+const CACHE_NAME = 'KindredVow-v1';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

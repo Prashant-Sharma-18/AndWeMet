@@ -23,7 +23,7 @@ function renderWithProviders(ui: React.ReactElement) {
   );
 }
 
-describe('AndWeMet React App', () => {
+describe('KindredVow React App', () => {
   beforeEach(() => {
     localStorage.clear();
   });
@@ -55,7 +55,7 @@ describe('AndWeMet React App', () => {
     expect(screen.getByText(/please enter a valid email address/i)).toBeInTheDocument();
 
     // Fill Step 1 and advance
-    await user.type(screen.getByLabelText(/your email id/i), 'test@andwemet.com');
+    await user.type(screen.getByLabelText(/your email id/i), 'test@KindredVow.com');
     await user.selectOptions(screen.getByLabelText(/current marital status/i), 'Single (Never Married)');
     await user.selectOptions(screen.getByLabelText(/city of residence/i), 'Bengaluru');
     await user.selectOptions(screen.getByLabelText(/profession/i), 'Technology / Engineering');
@@ -111,7 +111,7 @@ describe('AndWeMet React App', () => {
     const user = userEvent.setup();
     localStorage.setItem(
       'awm_user_session',
-      JSON.stringify({ firstName: 'Demo', lastName: 'Member', email: 'demo@andwemet.com' }),
+      JSON.stringify({ firstName: 'Demo', lastName: 'Member', email: 'demo@KindredVow.com' }),
     );
     renderWithProviders(<PackagesPage />);
 
@@ -148,7 +148,7 @@ describe('AndWeMet React App', () => {
     expect(screen.getByText(/admin access required/i)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: /sign in as demo admin/i }));
 
-    expect(await screen.findByText('demo@andwemet.com')).toBeInTheDocument();
+    expect(await screen.findByText('demo@KindredVow.com')).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: /approve/i }));
     expect(await screen.findByText('verified')).toBeInTheDocument();
   });

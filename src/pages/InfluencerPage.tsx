@@ -74,7 +74,7 @@ export const InfluencerPage: React.FC = () => {
         <div className="container">
           <h1 style={{ textTransform: 'uppercase' }}>Be an Influencer</h1>
           <p>
-            If you are keen to be an <strong>AndWeMet Influencer</strong>, learn how it works
+            If you are keen to be an <strong>KindredVow Influencer</strong>, learn how it works
             below and apply to join our partner network.
           </p>
         </div>
