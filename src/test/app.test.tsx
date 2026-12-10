@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { MemoryRouter } from 'react-router-dom';
+import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { AppProvider } from '../context/AppContext';
 import { HomePage } from '../pages/HomePage';
 import { SurveyPage } from '../pages/SurveyPage';
@@ -11,9 +11,17 @@ import { DashboardPage } from '../pages/DashboardPage';
 import { PackagesPage } from '../pages/PackagesPage';
 import { InfluencerPortalPage } from '../pages/InfluencerPortalPage';
 import { AdminPage } from '../pages/AdminPage';
-import { AuthModal } from '../components/AuthModal';
+import { AuthPage } from '../pages/AuthPage';
 import { Navbar } from '../components/Navbar';
 import { MobileBottomNav } from '../components/MobileBottomNav';
+import { BlogPage } from '../pages/BlogPage';
+import { BlogDetailPage } from '../pages/BlogDetailPage';
+import { BLOG_POSTS } from '../data/blogs';
+import { TermsPage } from '../pages/TermsPage';
+import { PrivacyPage } from '../pages/PrivacyPage';
+import { SafetyPage } from '../pages/SafetyPage';
+import { CookiesPage } from '../pages/CookiesPage';
+import { SupportChatbot } from '../components/SupportChatbot';
 
 function renderWithProviders(ui: React.ReactElement) {
   return render(
@@ -28,19 +36,41 @@ describe('KindredVow React App', () => {
     localStorage.clear();
   });
 
-  it('opens AuthModal on Signup tab when Register Here is clicked', async () => {
+  it('navigates to dedicated AuthPage Signup tab when Register Here is clicked', async () => {
     const user = userEvent.setup();
-    renderWithProviders(
-      <>
-        <HomePage />
-        <AuthModal />
-      </>,
+    render(
+      <AppProvider>
+        <MemoryRouter initialEntries={['/']}>
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/signup" element={<AuthPage defaultTab="signup" />} />
+          </Routes>
+        </MemoryRouter>
+      </AppProvider>,
     );
 
-    await user.click(screen.getByRole('button', { name: /register here/i }));
+    await user.click(screen.getByRole('link', { name: /register here/i }));
     expect(screen.getByRole('button', { name: /create your account/i })).toBeInTheDocument();
-    const pwdInput = screen.getByLabelText(/password/i);
+    const pwdInput = screen.getByLabelText(/^password$/i);
     expect(pwdInput).toHaveAttribute('type', 'password');
+  });
+
+  it('supports Login, Forgot Password, OTP, and Reset Password flow on AuthPage', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<AuthPage defaultTab="login" />);
+
+    await user.click(screen.getByRole('button', { name: /trouble logging in\? reset password/i }));
+    await user.type(screen.getByLabelText(/registered mobile number/i), '9876543210');
+    await user.click(screen.getByRole('button', { name: /send otp/i }));
+
+    await user.type(screen.getByLabelText(/otp code/i), '123456');
+    await user.click(screen.getByRole('button', { name: /verify & proceed/i }));
+
+    await user.type(screen.getByLabelText(/^new password$/i), 'Secret123');
+    await user.type(screen.getByLabelText(/confirm new password/i), 'Secret123');
+    await user.click(screen.getByRole('button', { name: /update password/i }));
+
+    expect(screen.getByRole('heading', { name: /password successfully changed/i })).toBeInTheDocument();
   });
 
   it('validates SurveyPage Step 1 before advancing to Step 2', async () => {
@@ -174,13 +204,17 @@ describe('KindredVow React App', () => {
     expect(screen.queryByText(/private audio\/video intro/i)).not.toBeInTheDocument();
   });
 
-  it('renders MobileBottomNav tabs and opens AuthModal on Account tap when logged out', async () => {
+  it('renders MobileBottomNav tabs and navigates to AuthPage on Account tap when logged out', async () => {
     const user = userEvent.setup();
-    renderWithProviders(
-      <>
-        <MobileBottomNav />
-        <AuthModal />
-      </>,
+    render(
+      <AppProvider>
+        <MemoryRouter initialEntries={['/']}>
+          <Routes>
+            <Route path="/" element={<MobileBottomNav />} />
+            <Route path="/login" element={<AuthPage defaultTab="login" />} />
+          </Routes>
+        </MemoryRouter>
+      </AppProvider>,
     );
 
     expect(screen.getByRole('link', { name: /home/i })).toBeInTheDocument();
@@ -204,9 +238,9 @@ describe('KindredVow React App', () => {
 
     // Switch to Deck view
     await user.click(screen.getByRole('button', { name: /deck/i }));
-    expect(screen.getByText('1 / 4')).toBeInTheDocument();
+    expect(screen.getByText('1 / 54')).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: /next card/i }));
-    expect(screen.getByText('2 / 4')).toBeInTheDocument();
+    expect(screen.getByText('2 / 54')).toBeInTheDocument();
 
     // Switch to Messages and test Date Invite + Safety Check-In
     await user.click(screen.getByRole('button', { name: /messages \(1\)/i }));
@@ -222,5 +256,144 @@ describe('KindredVow React App', () => {
     expect(screen.getByText(/safety check-in active with/i)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: /i'm safe/i }));
     expect(screen.queryByText(/safety check-in active with/i)).not.toBeInTheDocument();
+  });
+
+  it('renders 20 blogs with no counts on BlogPage and navigates to separate BlogDetailPage with interactivity', async () => {
+    const user = userEvent.setup();
+    expect(BLOG_POSTS.length).toBe(20);
+
+    render(
+      <AppProvider>
+        <MemoryRouter initialEntries={['/blog']}>
+          <Routes>
+            <Route path="/blog" element={<BlogPage />} />
+            <Route path="/blog/:id" element={<BlogDetailPage />} />
+          </Routes>
+        </MemoryRouter>
+      </AppProvider>,
+    );
+
+    // Ensure no count numbers in category pills
+    expect(screen.queryByRole('button', { name: /all \(/i })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^all$/i })).toBeInTheDocument();
+
+    // Search filters down to Financial Transparency article
+    await user.type(screen.getByLabelText(/search journal articles/i), 'Financial');
+    expect(screen.getByText(/financial transparency before commitment/i)).toBeInTheDocument();
+    expect(screen.queryByText(/first-date etiquette/i)).not.toBeInTheDocument();
+
+    // Bookmark and navigate to separate BlogDetailPage
+    await user.click(
+      screen.getByRole('button', { name: /bookmark financial transparency before commitment/i }),
+    );
+    await user.click(screen.getByRole('link', { name: /read essay/i }));
+
+    // Verify dedicated detail page + interactivity (Key Takeaways, Helpful, Poll, Comment)
+    expect(screen.getByRole('heading', { name: /key takeaways/i })).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: /helpful \(24\)/i }));
+    expect(screen.getByRole('button', { name: /helpful \(25\)/i })).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: /hybrid \(joint \+ personal accounts\)/i }));
+    expect(screen.getByText(/56%/)).toBeInTheDocument();
+
+    await user.type(screen.getByPlaceholderText(/share a thoughtful reflection/i), 'Great insights!');
+    await user.click(screen.getByRole('button', { name: /post reflection/i }));
+    expect(screen.getByText('Great insights!')).toBeInTheDocument();
+  });
+
+  it('opens Notification Center and marks notifications as read in Navbar', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<Navbar />);
+
+    await user.click(screen.getByRole('button', { name: /notifications/i }));
+    expect(screen.getByRole('region', { name: /notifications panel/i })).toBeInTheDocument();
+    expect(screen.getByText(/new 94% curated match/i)).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: /mark all read/i }));
+    expect(screen.queryByRole('button', { name: /mark all read/i })).not.toBeInTheDocument();
+  });
+
+  it('supports Compatibility Quiz, Advisor booking, and Empty State reset in DashboardPage', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<DashboardPage />);
+
+    await user.click(screen.getByRole('button', { name: /try demo member/i }));
+    expect(screen.getByText(/profile completeness/i)).toBeInTheDocument();
+
+    // Compatibility Quiz
+    await user.click(screen.getByRole('button', { name: /compatibility quiz/i }));
+    await user.click(screen.getByRole('button', { name: /save quiz & recalculate matches/i }));
+    expect(screen.getByRole('button', { name: /quiz completed/i })).toBeInTheDocument();
+
+    // Book Advisor
+    await user.click(screen.getByRole('button', { name: /book advisor/i }));
+    await user.type(screen.getByLabelText(/preferred date/i), '2026-12-22');
+    await user.click(screen.getByRole('button', { name: /confirm consultation/i }));
+    expect(screen.getByRole('button', { name: /advisor booked/i })).toBeInTheDocument();
+
+    // Empty state & Reset Filters
+    await user.selectOptions(screen.getByLabelText(/filter by city/i), 'Mumbai');
+    await user.selectOptions(screen.getByLabelText(/filter by marital status/i), 'Widower');
+    expect(screen.getByText(/no matches fit these filters/i)).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: /reset filters/i }));
+    expect(screen.getByText(/meera nair/i)).toBeInTheDocument();
+  });
+
+  it('displays 54 curated profiles with gender filter, search, and load more', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<DashboardPage />);
+
+    await user.click(screen.getByRole('button', { name: /try demo member/i }));
+    expect(screen.getByText(/showing 12 of 54 verified profiles/i)).toBeInTheDocument();
+
+    await user.selectOptions(screen.getByLabelText(/filter by gender/i), 'Woman');
+    expect(screen.getByText(/showing 12 of 27 verified profiles/i)).toBeInTheDocument();
+
+    await user.selectOptions(screen.getByLabelText(/filter by gender/i), 'Man');
+    expect(screen.getByText(/showing 12 of 27 verified profiles/i)).toBeInTheDocument();
+
+    await user.type(screen.getByLabelText(/search profiles/i), 'Rohan Krishnan');
+    expect(screen.getByText(/rohan krishnan, 35/i)).toBeInTheDocument();
+  });
+
+  it('renders Terms, Privacy, Safety, and Cookies pages cleanly', () => {
+    renderWithProviders(
+      <>
+        <TermsPage />
+        <PrivacyPage />
+        <SafetyPage />
+        <CookiesPage />
+      </>,
+    );
+    expect(screen.getByRole('heading', { name: /terms & conditions/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /privacy policy/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /safety & trust center/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /cookie policy/i })).toBeInTheDocument();
+  });
+
+  it('opens SupportChatbot and answers pricing & verification queries', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<SupportChatbot />);
+
+    await user.click(screen.getByRole('button', { name: /open support chatbot/i }));
+    expect(screen.getByRole('dialog', { name: /kindredvow support chatbot/i })).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: /membership pricing/i }));
+    expect(screen.getByText(/silver connect/i)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /view membership packages/i })).toBeInTheDocument();
+  });
+
+  it('shows Open Member Portal on HomePage when logged in and handles blocking active chat match', async () => {
+    const user = userEvent.setup();
+    localStorage.setItem(
+      'awm_user_session',
+      JSON.stringify({ firstName: 'Demo', lastName: 'Member', email: 'demo@kindredvow.com' }),
+    );
+    renderWithProviders(<HomePage />);
+    expect(screen.getByRole('link', { name: /open member portal/i })).toBeInTheDocument();
+
+    renderWithProviders(<DashboardPage />);
+    await user.click(screen.getByRole('button', { name: /block and report meera nair/i }));
+    expect(screen.getByRole('button', { name: /messages \(0\)/i })).toBeInTheDocument();
   });
 });

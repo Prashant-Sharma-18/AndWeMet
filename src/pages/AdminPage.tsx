@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { CheckCircle2, Flag, Lock, ShieldAlert, Users, XCircle } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import {
@@ -9,7 +10,7 @@ import {
 } from '../services/api';
 
 export const AdminPage: React.FC = () => {
-  const { user, loginUser, openAuthModal, showToast } = useApp();
+  const { user, loginUser, showToast } = useApp();
   const [overview, setOverview] = useState<AdminOverview | null>(null);
 
   const isAdmin = user?.role === 'admin';
@@ -39,13 +40,9 @@ export const AdminPage: React.FC = () => {
               : 'Please sign in with an administrator account to review KYC verifications and safety reports.'}
           </p>
           <div style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap' }}>
-            <button
-              type="button"
-              className="btn-awm btn-awm-primary"
-              onClick={() => openAuthModal('login')}
-            >
+            <Link to="/login" className="btn-awm btn-awm-primary">
               Admin Login
-            </button>
+            </Link>
             <button
               type="button"
               className="btn-awm"

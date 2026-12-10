@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Lock, X, ArrowLeft } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { apiLogin, apiResetPassword, apiSignup } from '../services/api';
@@ -66,6 +67,7 @@ export const AuthModal: React.FC = () => {
         password: loginPassword,
       });
       loginUser(session);
+      setLoginPassword('');
       showToast(`Welcome back, ${session.firstName}!`, 'success');
       closeAuthModal();
     } catch (err) {
@@ -106,6 +108,7 @@ export const AuthModal: React.FC = () => {
         mobile: mobile.trim(),
       });
       loginUser(session);
+      setSignupPassword('');
       showToast(`Welcome to KindredVow, ${session.firstName}!`, 'success');
       closeAuthModal();
     } catch (err) {
@@ -147,6 +150,9 @@ export const AuthModal: React.FC = () => {
     }
     setResetError('');
     await apiResetPassword(resetMobile.trim(), newPassword);
+    setOtp('');
+    setNewPassword('');
+    setConfirmPassword('');
     setAuthTab('success');
   };
 
@@ -281,7 +287,23 @@ export const AuthModal: React.FC = () => {
                     <Lock size={16} /> Secure Login
                   </button>
                   <p style={{ fontSize: 12, color: '#777', textAlign: 'center', marginTop: 14 }}>
-                    By logging in you agree to our Terms &amp; Conditions and Privacy Policy.
+                    By logging in you agree to our{' '}
+                    <Link
+                      to="/terms"
+                      onClick={closeAuthModal}
+                      style={{ color: '#7a1e3a', textDecoration: 'underline' }}
+                    >
+                      Terms &amp; Conditions
+                    </Link>{' '}
+                    and{' '}
+                    <Link
+                      to="/privacy"
+                      onClick={closeAuthModal}
+                      style={{ color: '#7a1e3a', textDecoration: 'underline' }}
+                    >
+                      Privacy Policy
+                    </Link>
+                    .
                   </p>
                 </form>
               )}

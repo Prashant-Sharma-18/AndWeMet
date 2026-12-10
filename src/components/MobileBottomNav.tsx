@@ -4,7 +4,7 @@ import { BookOpen, ClipboardList, Heart, Home, User } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 export const MobileBottomNav: React.FC = () => {
-  const { user, openAuthModal } = useApp();
+  const { user } = useApp();
   const navigate = useNavigate();
 
   return (
@@ -36,7 +36,7 @@ export const MobileBottomNav: React.FC = () => {
           if (user) {
             navigate('/dashboard');
           } else {
-            openAuthModal('login');
+            navigate('/login');
           }
         }}
       >

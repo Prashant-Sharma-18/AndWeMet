@@ -12,6 +12,15 @@ export interface UserSession {
   role?: 'member' | 'admin';
 }
 
+export interface NotificationItem {
+  id: string;
+  title: string;
+  detail: string;
+  time: string;
+  read: boolean;
+  route?: string;
+}
+
 interface ToastState {
   id: number;
   message: string;
@@ -33,6 +42,10 @@ interface AppContextValue {
   toast: ToastState | null;
   showToast: (message: string, type?: 'success' | 'error' | 'info') => void;
   clearToast: () => void;
+  notifications: NotificationItem[];
+  unreadCount: number;
+  addNotification: (title: string, detail: string, route?: string) => void;
+  markAllNotificationsRead: () => void;
 }
 
 const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
@@ -90,6 +103,24 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [authTab, setAuthTab] = useState<AuthTab>('login');
   const [language, setLanguage] = useState<LanguageCode>('en');
   const [toast, setToast] = useState<ToastState | null>(null);
+  const [notifications, setNotifications] = useState<NotificationItem[]>([
+    {
+      id: 'n1',
+      title: 'New 94% Curated Match',
+      detail: 'Meera Nair (Bengaluru) matches your lifestyle & weekend preferences.',
+      time: '2h ago',
+      read: false,
+      route: '/dashboard',
+    },
+    {
+      id: 'n2',
+      title: 'Complete Your Voice Intro',
+      detail: 'Profiles with a 15-second voice intro receive 2x more replies.',
+      time: '1d ago',
+      read: false,
+      route: '/dashboard',
+    },
+  ]);
 
   useEffect(() => {
     let active = true;
@@ -147,6 +178,26 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const clearToast = () => setToast(null);
 
+  const unreadCount = notifications.filter((n) => !n.read).length;
+
+  const addNotification = (title: string, detail: string, route?: string) => {
+    setNotifications((prev) => [
+      {
+        id: `n-${Date.now()}`,
+        title,
+        detail,
+        time: 'Just now',
+        read: false,
+        route,
+      },
+      ...prev,
+    ]);
+  };
+
+  const markAllNotificationsRead = () => {
+    setNotifications((prev) => prev.map((n) => ({ ...n, read: true })));
+  };
+
   const t = (key: string) => TRANSLATIONS[language][key] ?? TRANSLATIONS.en[key] ?? key;
 
   return (
@@ -166,6 +217,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         toast,
         showToast,
         clearToast,
+        notifications,
+        unreadCount,
+        addNotification,
+        markAllNotificationsRead,
       }}
     >
       {children}

@@ -31,16 +31,8 @@ export interface ProfileItem {
   image: string;
 }
 
-export interface BlogPost {
-  id: string;
-  title: string;
-  category: string;
-  date: string;
-  readTime: string;
-  image: string;
-  excerpt: string;
-  content: string[];
-}
+export { BLOG_POSTS } from './blogs';
+export type { BlogPost, BlogSection } from './blogs';
 
 export interface FaqItem {
   id: string;
@@ -167,68 +159,6 @@ export const RECENT_PROFILES: ProfileItem[] = [
   },
 ];
 
-export const BLOG_POSTS: BlogPost[] = [
-  {
-    id: 'b1',
-    title: 'Why Matchmaking After 30 Deserves a Thoughtful Approach',
-    category: 'Matchmaking',
-    date: 'November 2026',
-    readTime: '4 min read',
-    image: '/img/couple-square.jpg',
-    excerpt:
-      'At 30–55, you know yourself better than ever. Here is why curated, data-informed introductions outperform endless swiping.',
-    content: [
-      'By the time we reach our thirties and forties, our priorities, habits, and emotional boundaries are well-formed. Like baked earthen pots, we carry unique shapes and stories.',
-      'Traditional matrimonial portals often optimize for volume rather than compatibility, leaving busy professionals fatigued by unverified profiles and mismatched expectations.',
-      'KindredVow combines data science with mandatory verification so every introduction respects your time, safety, and readiness for a genuine partnership.',
-    ],
-  },
-  {
-    id: 'b2',
-    title: 'The Journey from Me to We: Navigating Compromise',
-    category: 'Relationships',
-    date: 'October 2026',
-    readTime: '5 min read',
-    image: '/img/blog-coffee.jpg',
-    excerpt:
-      'Building a shared life as an independent adult does not mean losing yourself — it means creating space together.',
-    content: [
-      'Independence is one of the greatest strengths of being single in your 30s or 40s. You have built routines, friendships, and a career you value.',
-      'Moving from "me" to "we" works best when both partners communicate deal-breakers early and stay curious about each other’s lived experiences.',
-      'Focus on shared core values — financial transparency, family boundaries, and lifestyle rhythm — rather than surface-level checklists.',
-    ],
-  },
-  {
-    id: 'b3',
-    title: 'How Mandatory Verification Builds Trust Online',
-    category: 'Trust & Safety',
-    date: 'September 2026',
-    readTime: '3 min read',
-    image: '/img/couple1.jpg',
-    excerpt:
-      'Studies show up to 70% of profiles on unverified platforms contain inaccuracies. Here is how KindredVow keeps our community authentic.',
-    content: [
-      'Trust is the foundation of any meaningful conversation. Without it, even promising matches stall before the first meeting.',
-      'Every KindredVow member completes identity and background verification before appearing in curated match recommendations.',
-      'This single commitment eliminates bots, catfishing, and casual time-wasters, allowing real people to meet with confidence.',
-    ],
-  },
-  {
-    id: 'b4',
-    title: 'Giving Love a Second Chance in Your 40s and 50s',
-    category: 'Stories',
-    date: 'August 2026',
-    readTime: '4 min read',
-    image: '/img/blog-secondchance.jpg',
-    excerpt:
-      'Whether divorced, separated, or widowed, companionship later in life brings clarity, warmth, and renewed joy.',
-    content: [
-      'Life chapters change, and wanting companionship at 40 or 50 is deeply human. Yet social circles naturally shrink as friends get busy with their own families.',
-      'A trusted introduction platform bridges that gap without awkwardness or judgment.',
-      'On KindredVow, you choose how you define your relationship — whether marriage, long-term partnership, or committed companionship.',
-    ],
-  },
-];
 
 export const GENERAL_FAQS: FaqItem[] = [
   {
