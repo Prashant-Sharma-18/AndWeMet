@@ -1,0 +1,127 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  member
+  admin
+}
+
+enum VerificationStatus {
+  unverified
+  pending
+  verified
+  rejected
+}
+
+enum MatchDecisionType {
+  pending
+  interested
+  passed
+}
+
+model User {
+  id           String        @id @default(cuid())
+  firstName    String
+  lastName     String
+  email        String        @unique
+  mobile       String?
+  gender       String?
+  role         UserRole      @default(member)
+  passwordHash String
+  plan         String        @default("Explorer")
+  createdAt    DateTime      @default(now())
+  profile      Profile?
+  verification Verification?
+  orders       Order[]
+}
+
+model Profile {
+  id               String   @id @default(cuid())
+  userId           String   @unique
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  age              Int
+  city             String
+  profession       String
+  maritalStatus    String
+  bio              String
+  coreValues       String?
+  dealBreakers     String?
+  blurPhotos       Boolean  @default(false)
+  confidentialMode Boolean  @default(false)
+  photos           String[]
+  updatedAt        DateTime @updatedAt
+}
+
+model Verification {
+  id         String             @id @default(cuid())
+  userId     String             @unique
+  user       User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  idType     String
+  lastFour   String
+  status     VerificationStatus @default(pending)
+  reviewedAt DateTime?
+  createdAt  DateTime           @default(now())
+}
+
+model MatchDecision {
+  id        String            @id @default(cuid())
+  userId    String
+  matchId   String
+  decision  MatchDecisionType @default(pending)
+  updatedAt DateTime          @updatedAt
+
+  @@unique([userId, matchId])
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  senderId  String
+  matchId   String
+  text      String
+  readAt    DateTime?
+  createdAt DateTime @default(now())
+}
+
+model SafetyReport {
+  id        String   @id @default(cuid())
+  reporterId String?
+  matchId   String
+  matchName String
+  reason    String
+  status    String   @default("open")
+  createdAt DateTime @default(now())
+}
+
+model Submission {
+  id        String   @id @default(cuid())
+  type      String
+  payload   Json
+  createdAt DateTime @default(now())
+}
+
+model Order {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  planId       String
+  planName     String
+  billingCycle String
+  amountInr    Int
+  status       String   @default("active")
+  createdAt    DateTime @default(now())
+}
+
+model Referral {
+  id        String   @id @default(cuid())
+  code      String
+  name      String
+  status    String   @default("Invited")
+  rewardInr Int      @default(0)
+  createdAt DateTime @default(now())
+}
