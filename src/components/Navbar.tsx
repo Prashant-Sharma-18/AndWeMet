@@ -89,7 +89,7 @@ export const Navbar: React.FC = () => {
     >
       <div className="container awm-navbar-inner">
         <Link to="/" className="awm-brand" onClick={closeAll}>
-          <img src="/img/cs-logo-sm.png" alt="KindredVow logo" />
+          <img src="/img/kindredvow-mark.svg" alt="KindredVow logo" />
           <span>KindredVow</span>
         </Link>
 

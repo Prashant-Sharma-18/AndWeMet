@@ -186,7 +186,7 @@ export const AuthModal: React.FC = () => {
           <div className="awm-auth-grid">
             <div className="awm-auth-aside">
               <div className="center">
-                <img src="/img/logo.png" alt="KindredVow" style={{ height: 52, marginBottom: 10 }} />
+                <img src="/img/kindredvow-mark.svg" alt="KindredVow" style={{ height: 52, marginBottom: 10 }} />
                 <h4 style={{ margin: 0, color: '#7a1e3a' }}>We find the best match for you</h4>
               </div>
               <div className="awm-auth-benefit">
