@@ -187,7 +187,7 @@ export const AuthModal: React.FC = () => {
             <div className="awm-auth-aside">
               <div className="center">
                 <img src="/img/logo.png" alt="AndWeMet" style={{ height: 52, marginBottom: 10 }} />
-                <h4 style={{ margin: 0, color: '#ca1f63' }}>We find the best match for you</h4>
+                <h4 style={{ margin: 0, color: '#7a1e3a' }}>We find the best match for you</h4>
               </div>
               <div className="awm-auth-benefit">
                 <img src="/img/shape.png" alt="" style={{ width: 32, flexShrink: 0 }} />
@@ -262,7 +262,7 @@ export const AuthModal: React.FC = () => {
                         style={{
                           background: 'none',
                           border: 'none',
-                          color: '#ca1f63',
+                          color: '#7a1e3a',
                           fontSize: 12,
                           cursor: 'pointer',
                           padding: 0,
@@ -393,7 +393,7 @@ export const AuthModal: React.FC = () => {
                     style={{
                       background: 'none',
                       border: 'none',
-                      color: '#ca1f63',
+                      color: '#7a1e3a',
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: 4,
@@ -454,7 +454,7 @@ export const AuthModal: React.FC = () => {
                         style={{
                           background: 'none',
                           border: 'none',
-                          color: '#ca1f63',
+                          color: '#7a1e3a',
                           fontSize: 12,
                           cursor: 'pointer',
                         }}

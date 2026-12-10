@@ -11,7 +11,7 @@ export const Toast: React.FC = () => {
 
   return (
     <div className="awm-toast" role="status" aria-live="polite">
-      <Icon size={20} color="#f15a96" />
+      <Icon size={20} color="#c59b5f" />
       <span style={{ flex: 1, fontSize: 14 }}>{toast.message}</span>
       <button
         type="button"

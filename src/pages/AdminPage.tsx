@@ -31,7 +31,7 @@ export const AdminPage: React.FC = () => {
     return (
       <section className="pd-80">
         <div className="container center" style={{ maxWidth: 560 }}>
-          <Lock size={48} color="#ca1f63" style={{ marginBottom: 14 }} />
+          <Lock size={48} color="#7a1e3a" style={{ marginBottom: 14 }} />
           <h2 className="c-darkpink">Admin Access Required</h2>
           <p style={{ color: '#555', marginBottom: 24 }}>
             {user
@@ -49,7 +49,7 @@ export const AdminPage: React.FC = () => {
             <button
               type="button"
               className="btn-awm"
-              style={{ borderColor: '#ca1f63', color: '#ca1f63' }}
+              style={{ borderColor: '#7a1e3a', color: '#7a1e3a' }}
               onClick={async () => {
                 const adminUser = await apiDemoLogin('admin');
                 loginUser(adminUser);
@@ -79,22 +79,22 @@ export const AdminPage: React.FC = () => {
             <>
               <div className="grid-4" style={{ marginBottom: 32 }}>
                 <div className="stat-card center" style={{ border: '1px solid #eee' }}>
-                  <Users size={26} color="#ca1f63" style={{ marginBottom: 6 }} />
+                  <Users size={26} color="#7a1e3a" style={{ marginBottom: 6 }} />
                   <h3>{overview.usersCount}</h3>
                   <p>Registered Accounts</p>
                 </div>
                 <div className="stat-card center" style={{ border: '1px solid #eee' }}>
-                  <CheckCircle2 size={26} color="#ca1f63" style={{ marginBottom: 6 }} />
+                  <CheckCircle2 size={26} color="#7a1e3a" style={{ marginBottom: 6 }} />
                   <h3>{Object.keys(overview.verifications).length}</h3>
                   <p>KYC Reviews</p>
                 </div>
                 <div className="stat-card center" style={{ border: '1px solid #eee' }}>
-                  <Flag size={26} color="#ca1f63" style={{ marginBottom: 6 }} />
+                  <Flag size={26} color="#7a1e3a" style={{ marginBottom: 6 }} />
                   <h3>{overview.reports.length}</h3>
                   <p>Safety Reports</p>
                 </div>
                 <div className="stat-card center" style={{ border: '1px solid #eee' }}>
-                  <ShieldAlert size={26} color="#ca1f63" style={{ marginBottom: 6 }} />
+                  <ShieldAlert size={26} color="#7a1e3a" style={{ marginBottom: 6 }} />
                   <h3>{overview.submissions.length}</h3>
                   <p>Form Submissions</p>
                 </div>
@@ -138,7 +138,7 @@ export const AdminPage: React.FC = () => {
                                     ? '#1b7f4b'
                                     : info.status === 'rejected'
                                       ? '#c62828'
-                                      : '#ca1f63',
+                                      : '#7a1e3a',
                               }}
                             >
                               {info.status}
@@ -189,10 +189,10 @@ export const AdminPage: React.FC = () => {
                         <div
                           key={rep.id}
                           style={{
-                            border: '1px solid #f3d0da',
+                            border: '1px solid #e5c8c0',
                             borderRadius: 6,
                             padding: 14,
-                            background: '#fdf6f9',
+                            background: '#f9f3ef',
                           }}
                         >
                           <div style={{ fontWeight: 700, color: '#b3264c' }}>

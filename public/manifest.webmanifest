@@ -4,8 +4,8 @@
   "description": "Data science enabled matchmaking platform for verified adults aged 30–55.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#f15a96",
+  "background_color": "#fcf9f6",
+  "theme_color": "#7a1e3a",
   "orientation": "portrait-primary",
   "icons": [
     {

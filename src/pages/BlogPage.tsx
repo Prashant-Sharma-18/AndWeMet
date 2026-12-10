@@ -62,9 +62,9 @@ export const BlogPage: React.FC = () => {
                 style={{
                   padding: '8px 18px',
                   fontSize: 13,
-                  background: selectedCategory === cat ? '#f15a96' : '#fff',
+                  background: selectedCategory === cat ? '#c59b5f' : '#fff',
                   color: selectedCategory === cat ? '#fff' : '#333',
-                  borderColor: selectedCategory === cat ? '#f15a96' : '#ddd',
+                  borderColor: selectedCategory === cat ? '#c59b5f' : '#ddd',
                 }}
               >
                 {cat}
@@ -94,7 +94,7 @@ export const BlogPage: React.FC = () => {
                 <div style={{ padding: 24, flex: 1, display: 'flex', flexDirection: 'column' }}>
                   <span
                     style={{
-                      color: '#ca1f63',
+                      color: '#7a1e3a',
                       fontSize: 12,
                       fontWeight: 700,
                       textTransform: 'uppercase',
@@ -153,7 +153,7 @@ export const BlogPage: React.FC = () => {
             </button>
             <span
               style={{
-                color: '#ca1f63',
+                color: '#7a1e3a',
                 fontSize: 12,
                 fontWeight: 700,
                 textTransform: 'uppercase',

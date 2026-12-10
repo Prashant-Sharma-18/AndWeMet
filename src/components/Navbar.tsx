@@ -140,7 +140,7 @@ export const Navbar: React.FC = () => {
                     <ul className="awm-mega-list">
                       <li>
                         <Link to="/about" className="awm-mega-link" onClick={closeAll}>
-                          <Heart size={18} color="#ca1f63" style={{ flexShrink: 0, marginTop: 2 }} />
+                          <Heart size={18} color="#7a1e3a" style={{ flexShrink: 0, marginTop: 2 }} />
                           <span>
                             <span className="awm-mega-link-title">{t('nav.about')}</span>
                             <span className="awm-mega-link-desc">
@@ -153,7 +153,7 @@ export const Navbar: React.FC = () => {
                         <Link to="/dashboard" className="awm-mega-link" onClick={closeAll}>
                           <ShieldCheck
                             size={18}
-                            color="#ca1f63"
+                            color="#7a1e3a"
                             style={{ flexShrink: 0, marginTop: 2 }}
                           />
                           <span>
@@ -168,7 +168,7 @@ export const Navbar: React.FC = () => {
                         <Link to="/coming-soon" className="awm-mega-link" onClick={closeAll}>
                           <Smartphone
                             size={18}
-                            color="#ca1f63"
+                            color="#7a1e3a"
                             style={{ flexShrink: 0, marginTop: 2 }}
                           />
                           <span>
@@ -189,7 +189,7 @@ export const Navbar: React.FC = () => {
                         <Link to="/survey" className="awm-mega-link" onClick={closeAll}>
                           <ClipboardList
                             size={18}
-                            color="#ca1f63"
+                            color="#7a1e3a"
                             style={{ flexShrink: 0, marginTop: 2 }}
                           />
                           <span>
@@ -202,7 +202,7 @@ export const Navbar: React.FC = () => {
                       </li>
                       <li>
                         <Link to="/influencer" className="awm-mega-link" onClick={closeAll}>
-                          <Users size={18} color="#ca1f63" style={{ flexShrink: 0, marginTop: 2 }} />
+                          <Users size={18} color="#7a1e3a" style={{ flexShrink: 0, marginTop: 2 }} />
                           <span>
                             <span className="awm-mega-link-title">{t('nav.influencer')}</span>
                             <span className="awm-mega-link-desc">
@@ -215,7 +215,7 @@ export const Navbar: React.FC = () => {
                         <Link to="/influencer-portal" className="awm-mega-link" onClick={closeAll}>
                           <Sparkles
                             size={18}
-                            color="#ca1f63"
+                            color="#7a1e3a"
                             style={{ flexShrink: 0, marginTop: 2 }}
                           />
                           <span>
@@ -230,7 +230,7 @@ export const Navbar: React.FC = () => {
                         <Link to="/packages" className="awm-mega-link" onClick={closeAll}>
                           <Sparkles
                             size={18}
-                            color="#ca1f63"
+                            color="#7a1e3a"
                             style={{ flexShrink: 0, marginTop: 2 }}
                           />
                           <span>
@@ -299,7 +299,7 @@ export const Navbar: React.FC = () => {
                         <Link to="/blog" className="awm-mega-link" onClick={closeAll}>
                           <BookOpen
                             size={18}
-                            color="#ca1f63"
+                            color="#7a1e3a"
                             style={{ flexShrink: 0, marginTop: 2 }}
                           />
                           <span>
@@ -334,7 +334,7 @@ export const Navbar: React.FC = () => {
                         <Link to="/faq" className="awm-mega-link" onClick={closeAll}>
                           <HelpCircle
                             size={18}
-                            color="#ca1f63"
+                            color="#7a1e3a"
                             style={{ flexShrink: 0, marginTop: 2 }}
                           />
                           <span>
@@ -347,7 +347,7 @@ export const Navbar: React.FC = () => {
                       </li>
                       <li>
                         <Link to="/contact" className="awm-mega-link" onClick={closeAll}>
-                          <Mail size={18} color="#ca1f63" style={{ flexShrink: 0, marginTop: 2 }} />
+                          <Mail size={18} color="#7a1e3a" style={{ flexShrink: 0, marginTop: 2 }} />
                           <span>
                             <span className="awm-mega-link-title">{t('nav.contact')}</span>
                             <span className="awm-mega-link-desc">
@@ -360,7 +360,7 @@ export const Navbar: React.FC = () => {
                         <Link to="/admin" className="awm-mega-link" onClick={closeAll}>
                           <ShieldCheck
                             size={18}
-                            color="#ca1f63"
+                            color="#7a1e3a"
                             style={{ flexShrink: 0, marginTop: 2 }}
                           />
                           <span>

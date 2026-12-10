@@ -132,7 +132,7 @@ export const DashboardPage: React.FC = () => {
     return (
       <section className="pd-80">
         <div className="container center" style={{ maxWidth: 560 }}>
-          <ShieldCheck size={52} color="#ca1f63" style={{ marginBottom: 14 }} />
+          <ShieldCheck size={52} color="#7a1e3a" style={{ marginBottom: 14 }} />
           <h2 className="c-darkpink">Member Matchmaking Portal</h2>
           <p style={{ color: '#555', marginBottom: 24 }}>
             Sign in or create an account to view curated matches aged 30–55, complete mandatory
@@ -156,7 +156,7 @@ export const DashboardPage: React.FC = () => {
             <button
               type="button"
               className="btn-awm"
-              style={{ borderColor: '#ca1f63', color: '#ca1f63' }}
+              style={{ borderColor: '#7a1e3a', color: '#7a1e3a' }}
               onClick={async () => {
                 const session = await apiDemoLogin('member');
                 loginUser(session);
@@ -280,9 +280,9 @@ export const DashboardPage: React.FC = () => {
                   style={{
                     padding: '9px 16px',
                     fontSize: 14,
-                    background: active ? '#ca1f63' : '#fff',
+                    background: active ? '#7a1e3a' : '#fff',
                     color: active ? '#fff' : '#333',
-                    borderColor: active ? '#ca1f63' : '#ddd',
+                    borderColor: active ? '#7a1e3a' : '#ddd',
                   }}
                 >
                   <Icon size={16} />
@@ -329,7 +329,7 @@ export const DashboardPage: React.FC = () => {
                         gap: 5,
                         fontSize: 13,
                         fontWeight: 600,
-                        background: viewMode === 'list' ? '#ca1f63' : '#fff',
+                        background: viewMode === 'list' ? '#7a1e3a' : '#fff',
                         color: viewMode === 'list' ? '#fff' : '#444',
                       }}
                     >
@@ -350,7 +350,7 @@ export const DashboardPage: React.FC = () => {
                         gap: 5,
                         fontSize: 13,
                         fontWeight: 600,
-                        background: viewMode === 'deck' ? '#ca1f63' : '#fff',
+                        background: viewMode === 'deck' ? '#7a1e3a' : '#fff',
                         color: viewMode === 'deck' ? '#fff' : '#444',
                       }}
                     >
@@ -452,7 +452,7 @@ export const DashboardPage: React.FC = () => {
                               height: 72,
                               borderRadius: '50%',
                               objectFit: 'cover',
-                              border: '2px solid #f15a96',
+                              border: '2px solid #c59b5f',
                               filter:
                                 blurPhotos && status !== 'interested' ? 'blur(5px)' : 'none',
                               transition: 'filter 0.2s ease',
@@ -463,7 +463,7 @@ export const DashboardPage: React.FC = () => {
                               position: 'absolute',
                               bottom: -2,
                               right: -4,
-                              background: '#ca1f63',
+                              background: '#7a1e3a',
                               color: '#fff',
                               fontSize: 10,
                               fontWeight: 700,
@@ -508,12 +508,12 @@ export const DashboardPage: React.FC = () => {
                         <div
                           style={{
                             textAlign: 'center',
-                            background: '#fdf0f5',
+                            background: '#f7f0ec',
                             padding: '8px 12px',
                             borderRadius: 8,
                           }}
                         >
-                          <div style={{ fontSize: 18, fontWeight: 700, color: '#ca1f63' }}>
+                          <div style={{ fontSize: 18, fontWeight: 700, color: '#7a1e3a' }}>
                             {match.compatibility}%
                           </div>
                           <div style={{ fontSize: 11, color: '#777' }}>Match</div>
@@ -536,7 +536,7 @@ export const DashboardPage: React.FC = () => {
                         }}
                       >
                         <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 12 }}>
-                          <Volume2 size={16} color="#ca1f63" />
+                          <Volume2 size={16} color="#7a1e3a" />
                           <div>
                             <div style={{ fontWeight: 700, color: '#333' }}>
                               {match.voicePrompt.question}
@@ -561,7 +561,7 @@ export const DashboardPage: React.FC = () => {
                             height: 34,
                             borderRadius: '50%',
                             border: 'none',
-                            background: '#ca1f63',
+                            background: '#7a1e3a',
                             color: '#fff',
                             display: 'inline-flex',
                             alignItems: 'center',
@@ -576,8 +576,8 @@ export const DashboardPage: React.FC = () => {
 
                       <div
                         style={{
-                          background: '#fdf6f9',
-                          borderLeft: '3px solid #f15a96',
+                          background: '#f9f3ef',
+                          borderLeft: '3px solid #c59b5f',
                           padding: '8px 12px',
                           borderRadius: 4,
                           fontSize: 12,
@@ -585,7 +585,7 @@ export const DashboardPage: React.FC = () => {
                       >
                         <strong
                           style={{
-                            color: '#ca1f63',
+                            color: '#7a1e3a',
                             display: 'inline-flex',
                             alignItems: 'center',
                             gap: 4,
@@ -661,7 +661,7 @@ export const DashboardPage: React.FC = () => {
                               className="btn-awm"
                               title="Block & Report"
                               aria-label={`Block and report ${match.name}`}
-                              style={{ borderColor: '#f3d0da', color: '#b3264c', padding: '10px 12px' }}
+                              style={{ borderColor: '#e5c8c0', color: '#b3264c', padding: '10px 12px' }}
                               onClick={() => handleReport(match.id, match.name)}
                             >
                               <Flag size={15} />
@@ -693,7 +693,7 @@ export const DashboardPage: React.FC = () => {
                   >
                     <ChevronLeft size={16} /> Prev Card
                   </button>
-                  <span style={{ fontSize: 13, fontWeight: 700, color: '#ca1f63' }}>
+                  <span style={{ fontSize: 13, fontWeight: 700, color: '#7a1e3a' }}>
                     {(deckIndex % deckMatches.length) + 1} / {deckMatches.length}
                   </span>
                   <button
@@ -712,7 +712,7 @@ export const DashboardPage: React.FC = () => {
           {activeTab === 'messages' && (
             <div className="grid-2" style={{ gridTemplateColumns: '0.8fr 1.2fr', alignItems: 'start' }}>
               <div style={{ border: '1px solid #e5e5e5', borderRadius: 8, overflow: 'hidden' }}>
-                <div style={{ padding: 14, background: '#fdf0f5', fontWeight: 700, color: '#ca1f63' }}>
+                <div style={{ padding: 14, background: '#f7f0ec', fontWeight: 700, color: '#7a1e3a' }}>
                   Interested Connections
                 </div>
                 {interestedMatches.length === 0 ? (
@@ -730,7 +730,7 @@ export const DashboardPage: React.FC = () => {
                         padding: 14,
                         border: 'none',
                         borderBottom: '1px solid #f0f0f0',
-                        background: selectedMatchId === m.id ? '#fdf0f5' : '#fff',
+                        background: selectedMatchId === m.id ? '#f7f0ec' : '#fff',
                         textAlign: 'left',
                         cursor: 'pointer',
                         display: 'flex',
@@ -742,7 +742,7 @@ export const DashboardPage: React.FC = () => {
                         <div style={{ fontWeight: 700 }}>{m.name}</div>
                         <div style={{ fontSize: 12, color: '#777' }}>{m.city}</div>
                       </div>
-                      <span style={{ fontSize: 12, color: '#ca1f63', fontWeight: 700 }}>
+                      <span style={{ fontSize: 12, color: '#7a1e3a', fontWeight: 700 }}>
                         {m.compatibility}%
                       </span>
                     </button>
@@ -791,8 +791,8 @@ export const DashboardPage: React.FC = () => {
                           style={{
                             padding: '7px 12px',
                             fontSize: 12,
-                            borderColor: '#f2c3d6',
-                            color: '#ca1f63',
+                            borderColor: '#e2cfc5',
+                            color: '#7a1e3a',
                           }}
                           onClick={() => setDateModalOpen(true)}
                         >
@@ -804,7 +804,7 @@ export const DashboardPage: React.FC = () => {
                           style={{
                             padding: '7px 12px',
                             fontSize: 12,
-                            borderColor: '#f2c3d6',
+                            borderColor: '#e2cfc5',
                             color: '#b3264c',
                           }}
                           onClick={() => setSafetyModalOpen(true)}
@@ -880,7 +880,7 @@ export const DashboardPage: React.FC = () => {
                         key={msg.id}
                         style={{
                           alignSelf: msg.sender === 'me' ? 'flex-end' : 'flex-start',
-                          background: msg.sender === 'me' ? '#ca1f63' : '#f3f3f3',
+                          background: msg.sender === 'me' ? '#7a1e3a' : '#f3f3f3',
                           color: msg.sender === 'me' ? '#fff' : '#333',
                           padding: '10px 14px',
                           borderRadius: 10,
@@ -910,9 +910,9 @@ export const DashboardPage: React.FC = () => {
                         fontSize: 11,
                         padding: '5px 10px',
                         borderRadius: 999,
-                        border: '1px solid #f2c3d6',
-                        background: '#fdf0f5',
-                        color: '#ca1f63',
+                        border: '1px solid #e2cfc5',
+                        background: '#f7f0ec',
+                        color: '#7a1e3a',
                         cursor: 'pointer',
                       }}
                     >
@@ -1036,7 +1036,7 @@ export const DashboardPage: React.FC = () => {
                               height: 20,
                               borderRadius: '50%',
                               border: 'none',
-                              background: '#ca1f63',
+                              background: '#7a1e3a',
                               color: '#fff',
                               fontSize: 11,
                               cursor: 'pointer',
@@ -1052,12 +1052,12 @@ export const DashboardPage: React.FC = () => {
                         width: 68,
                         height: 68,
                         borderRadius: 8,
-                        border: '2px dashed #f15a96',
+                        border: '2px dashed #c59b5f',
                         display: 'flex',
                         flexDirection: 'column',
                         alignItems: 'center',
                         justifyContent: 'center',
-                        color: '#ca1f63',
+                        color: '#7a1e3a',
                         fontSize: 11,
                         cursor: 'pointer',
                       }}
@@ -1146,7 +1146,7 @@ export const DashboardPage: React.FC = () => {
                     <button
                       type="submit"
                       className="btn-awm"
-                      style={{ width: '100%', background: '#fff', color: '#ca1f63' }}
+                      style={{ width: '100%', background: '#fff', color: '#7a1e3a' }}
                     >
                       Submit for Verification
                     </button>
@@ -1186,7 +1186,7 @@ export const DashboardPage: React.FC = () => {
                           marginBottom: 6,
                         }}
                       >
-                        <strong style={{ textTransform: 'uppercase', color: '#ca1f63', fontSize: 13 }}>
+                        <strong style={{ textTransform: 'uppercase', color: '#7a1e3a', fontSize: 13 }}>
                           {sub.type}
                         </strong>
                         <span style={{ fontSize: 12, color: '#777' }}>
@@ -1479,12 +1479,12 @@ export const DashboardPage: React.FC = () => {
                 height: 112,
                 borderRadius: '50%',
                 objectFit: 'cover',
-                border: '3px solid #f15a96',
+                border: '3px solid #c59b5f',
                 marginBottom: 14,
               }}
             />
             <h3 style={{ marginBottom: 4 }}>{videoCallMatch.name}</h3>
-            <p style={{ color: '#f15a96', fontSize: 13, marginBottom: 22 }}>
+            <p style={{ color: '#c59b5f', fontSize: 13, marginBottom: 22 }}>
               Private Audio/Video Intro &bull; {String(Math.floor(callSeconds / 60)).padStart(2, '0')}:
               {String(callSeconds % 60).padStart(2, '0')}
             </p>

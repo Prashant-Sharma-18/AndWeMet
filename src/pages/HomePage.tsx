@@ -93,7 +93,7 @@ export const HomePage: React.FC = () => {
               <Link
                 to="/faq"
                 className="btn-awm"
-                style={{ borderColor: '#ca1f63', color: '#ca1f63' }}
+                style={{ borderColor: '#7a1e3a', color: '#7a1e3a' }}
               >
                 Join Early Bird List
               </Link>
@@ -166,9 +166,9 @@ export const HomePage: React.FC = () => {
               src={currentTestimonial.image}
               alt={currentTestimonial.name}
               className="testimonial-avatar"
-              style={{ objectFit: 'cover', border: '3px solid #f15a96' }}
+              style={{ objectFit: 'cover', border: '3px solid #c59b5f' }}
             />
-            <Quote size={26} color="#ca1f63" style={{ opacity: 0.4, marginBottom: 8 }} />
+            <Quote size={26} color="#7a1e3a" style={{ opacity: 0.4, marginBottom: 8 }} />
             <p className="testimonial-quote">&ldquo;{currentTestimonial.quote}&rdquo;</p>
             <div className="testimonial-author">
               {currentTestimonial.name} &bull; {currentTestimonial.city}
@@ -224,7 +224,7 @@ export const HomePage: React.FC = () => {
                   {profile.name}, {profile.age}
                 </h3>
                 <p>{profile.profession}</p>
-                <p style={{ color: '#f15a96', marginTop: 4 }}>{profile.city}</p>
+                <p style={{ color: '#c59b5f', marginTop: 4 }}>{profile.city}</p>
               </div>
             ))}
           </div>

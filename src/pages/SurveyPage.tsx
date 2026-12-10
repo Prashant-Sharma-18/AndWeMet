@@ -145,7 +145,7 @@ export const SurveyPage: React.FC = () => {
           <div className="survey-card">
             {submitted ? (
               <div className="center" style={{ padding: '24px 12px' }}>
-                <CheckCircle2 size={56} color="#ca1f63" style={{ marginBottom: 14 }} />
+                <CheckCircle2 size={56} color="#7a1e3a" style={{ marginBottom: 14 }} />
                 <h2 className="c-darkpink">Thank You for Completing the Survey!</h2>
                 <p style={{ color: '#555', maxWidth: 520, margin: '0 auto 24px' }}>
                   We appreciate your insights, <strong>{form.email}</strong>. Your responses help
@@ -173,7 +173,7 @@ export const SurveyPage: React.FC = () => {
                     marginBottom: 8,
                     fontSize: 13,
                     fontWeight: 700,
-                    color: '#ca1f63',
+                    color: '#7a1e3a',
                   }}
                 >
                   <span>

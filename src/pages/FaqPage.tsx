@@ -227,7 +227,7 @@ export const FaqPage: React.FC = () => {
               <button
                 type="submit"
                 className="btn-awm"
-                style={{ width: '100%', background: '#fff', color: '#ca1f63' }}
+                style={{ width: '100%', background: '#fff', color: '#7a1e3a' }}
               >
                 Submit Early Bird Request
               </button>

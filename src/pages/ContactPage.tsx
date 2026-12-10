@@ -60,15 +60,15 @@ export const ContactPage: React.FC = () => {
             </p>
             <div style={{ display: 'grid', gap: 18 }}>
               <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
-                <Mail size={20} color="#ca1f63" />
+                <Mail size={20} color="#7a1e3a" />
                 <span>support@andwemet.com</span>
               </div>
               <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
-                <Phone size={20} color="#ca1f63" />
+                <Phone size={20} color="#7a1e3a" />
                 <span>+91 98100 00000</span>
               </div>
               <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
-                <MapPin size={20} color="#ca1f63" />
+                <MapPin size={20} color="#7a1e3a" />
                 <span>New Delhi &amp; Bengaluru, India</span>
               </div>
             </div>
@@ -117,7 +117,7 @@ export const ContactPage: React.FC = () => {
               <button
                 type="submit"
                 className="btn-awm"
-                style={{ width: '100%', background: '#fff', color: '#ca1f63' }}
+                style={{ width: '100%', background: '#fff', color: '#7a1e3a' }}
               >
                 Send Message
               </button>

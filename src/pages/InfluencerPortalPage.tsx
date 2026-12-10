@@ -60,22 +60,22 @@ export const InfluencerPortalPage: React.FC = () => {
             <>
               <div className="grid-4" style={{ marginBottom: 32 }}>
                 <div className="stat-card center" style={{ border: '1px solid #eee' }}>
-                  <TrendingUp size={28} color="#ca1f63" style={{ marginBottom: 8 }} />
+                  <TrendingUp size={28} color="#7a1e3a" style={{ marginBottom: 8 }} />
                   <h3>{stats.clicks}</h3>
                   <p>Link Clicks</p>
                 </div>
                 <div className="stat-card center" style={{ border: '1px solid #eee' }}>
-                  <Users size={28} color="#ca1f63" style={{ marginBottom: 8 }} />
+                  <Users size={28} color="#7a1e3a" style={{ marginBottom: 8 }} />
                   <h3>{stats.signups}</h3>
                   <p>Signups</p>
                 </div>
                 <div className="stat-card center" style={{ border: '1px solid #eee' }}>
-                  <UserCheck size={28} color="#ca1f63" style={{ marginBottom: 8 }} />
+                  <UserCheck size={28} color="#7a1e3a" style={{ marginBottom: 8 }} />
                   <h3>{stats.verified}</h3>
                   <p>Verified Referrals</p>
                 </div>
                 <div className="stat-card center" style={{ border: '1px solid #eee' }}>
-                  <Wallet size={28} color="#ca1f63" style={{ marginBottom: 8 }} />
+                  <Wallet size={28} color="#7a1e3a" style={{ marginBottom: 8 }} />
                   <h3>₹{stats.earningsInr.toLocaleString('en-IN')}</h3>
                   <p>Total Earned</p>
                 </div>
@@ -87,7 +87,7 @@ export const InfluencerPortalPage: React.FC = () => {
                     border: '1px solid #e5e5e5',
                     borderRadius: 8,
                     padding: 24,
-                    background: '#fdf0f5',
+                    background: '#f7f0ec',
                   }}
                 >
                   <h3 className="c-darkpink">Your Unique Referral Link</h3>
@@ -123,7 +123,7 @@ export const InfluencerPortalPage: React.FC = () => {
                     <button
                       type="submit"
                       className="btn-awm"
-                      style={{ background: '#fff', color: '#ca1f63', flexShrink: 0 }}
+                      style={{ background: '#fff', color: '#7a1e3a', flexShrink: 0 }}
                     >
                       <Send size={16} /> Invite
                     </button>
@@ -160,7 +160,7 @@ export const InfluencerPortalPage: React.FC = () => {
                           style={{
                             fontSize: 12,
                             fontWeight: 700,
-                            color: item.status === 'Verified' ? '#1b7f4b' : '#ca1f63',
+                            color: item.status === 'Verified' ? '#1b7f4b' : '#7a1e3a',
                           }}
                         >
                           {item.status}

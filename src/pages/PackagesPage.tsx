@@ -52,7 +52,7 @@ export const PackagesPage: React.FC = () => {
             <div
               style={{
                 display: 'inline-flex',
-                background: '#f3e6ec',
+                background: '#efe5de',
                 padding: 4,
                 borderRadius: 999,
                 gap: 4,
@@ -67,7 +67,7 @@ export const PackagesPage: React.FC = () => {
                   padding: '8px 18px',
                   fontWeight: 700,
                   cursor: 'pointer',
-                  background: !annual ? '#ca1f63' : 'transparent',
+                  background: !annual ? '#7a1e3a' : 'transparent',
                   color: !annual ? '#fff' : '#555',
                 }}
               >
@@ -82,7 +82,7 @@ export const PackagesPage: React.FC = () => {
                   padding: '8px 18px',
                   fontWeight: 700,
                   cursor: 'pointer',
-                  background: annual ? '#ca1f63' : 'transparent',
+                  background: annual ? '#7a1e3a' : 'transparent',
                   color: annual ? '#fff' : '#555',
                 }}
               >
@@ -98,7 +98,7 @@ export const PackagesPage: React.FC = () => {
                 <div
                   key={plan.id}
                   style={{
-                    border: plan.popular ? '2px solid #ca1f63' : '1px solid #e2e2e2',
+                    border: plan.popular ? '2px solid #7a1e3a' : '1px solid #e2e2e2',
                     borderRadius: 10,
                     padding: 24,
                     display: 'flex',
@@ -111,7 +111,7 @@ export const PackagesPage: React.FC = () => {
                     <span
                       style={{
                         alignSelf: 'flex-start',
-                        background: '#ca1f63',
+                        background: '#7a1e3a',
                         color: '#fff',
                         fontSize: 11,
                         fontWeight: 700,
@@ -147,7 +147,7 @@ export const PackagesPage: React.FC = () => {
                   >
                     {plan.features.map((feat) => (
                       <li key={feat} style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
-                        <Check size={16} color="#ca1f63" style={{ flexShrink: 0, marginTop: 3 }} />
+                        <Check size={16} color="#7a1e3a" style={{ flexShrink: 0, marginTop: 3 }} />
                         <span>{feat}</span>
                       </li>
                     ))}
@@ -195,7 +195,7 @@ export const PackagesPage: React.FC = () => {
             </p>
             <div
               style={{
-                background: '#fdf0f5',
+                background: '#f7f0ec',
                 padding: 16,
                 borderRadius: 8,
                 marginBottom: 20,
